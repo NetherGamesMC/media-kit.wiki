@@ -1,5 +1,3 @@
-# Colour Palette
-
 - #f68e56
 - #eb9b33
 - #ffba37
