@@ -1,6 +1,6 @@
 # Logos
 
-### Note: Please use the download links below to get the original quality ones. The ones you see on this page are scaled down!
+**Note: Please use the download links below to get the original quality ones. The ones you see on this page are scaled down!**
 
 
 # Transparent
