@@ -1,7 +1,7 @@
 Here is the Media Kit for NetherGames, which contains artwork from 2016-present.
 
 If you want all of the logos and icons, head over to:  
-https://minhaskamal.github.io/DownGit/#/home?url=https://github.com/NetherGamesMC/media-kit/tree/main/Brand%20Assets%20Kit  
+https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2FNetherGamesMC%2Fmedia-kit%2Ftree%2Fmain%2FBrand%20Assets%20Kit&filename=NetherGames%20Brand%20Assets%20Kit
 to download the whole `Brand Assets Kit` folder
 
 If you want the whole kit, head over to:  
